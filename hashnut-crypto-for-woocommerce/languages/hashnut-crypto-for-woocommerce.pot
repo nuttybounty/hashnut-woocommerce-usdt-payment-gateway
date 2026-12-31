@@ -1,0 +1,751 @@
+# Copyright (C) 2026 HashNut
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-30T16:31:22+00:00\n"
+"Project-Id-Version: HashNut Crypto for WooCommerce 0.3.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hashnut-crypto-for-woocommerce\n"
+"X-Domain: hashnut-crypto-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: hashnut-crypto-for-woocommerce.php:3
+msgid "HashNut Crypto for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: hashnut-crypto-for-woocommerce.php:4
+msgid "https://hashnut.com"
+msgstr ""
+
+#. Description of the plugin
+#: hashnut-crypto-for-woocommerce.php:5
+msgid "Accept stablecoin payments (such as USDT and USDC) in WooCommerce through HashNut, a non-custodial crypto payments service. Buyers pay on the HashNut payment page, using the currencies and networks you enable in HashNut, and orders update automatically."
+msgstr ""
+
+#. Author of the plugin
+#: hashnut-crypto-for-woocommerce.php:10
+msgid "HashNut"
+msgstr ""
+
+#: hashnut-crypto-for-woocommerce.php:61
+msgid "HashNut Crypto for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
+
+#: hashnut-crypto-for-woocommerce.php:106
+msgid "Settings"
+msgstr ""
+
+#: includes/class-hashnut-wc-cron.php:45
+msgid "Every 5 minutes (HashNut Crypto)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:22
+msgid "HashNut Crypto"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:23
+msgid "Take stablecoin payments through HashNut. Buyers pay on the HashNut payment page with the currencies and networks you enable in HashNut; orders update automatically. Refunds are made from the HashNut dashboard."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:56
+msgid "Enable"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:58
+msgid "Accept crypto with HashNut"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:62
+msgid "Title"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:64
+msgid "What buyers see at checkout."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:69
+msgid "Description"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:71
+msgid "Shown under the title at checkout."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:76
+msgid "Connection"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:80
+msgid "Environment"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:83
+msgid "Sandbox (test networks, no real money)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:84
+msgid "Production (real money)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:87
+msgid "Each environment has its own keys and webhook secret in HashNut."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:90
+msgid "Sandbox secret key"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:93
+msgid "HashNut → Developers → API keys (Sandbox)."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:96
+msgid "Sandbox webhook secret"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:99
+msgid "HashNut → Developers → Webhooks (Sandbox) → Signing secret."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:102
+msgid "Production secret key"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:105
+msgid "HashNut → Developers → API keys (Production)."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:108
+msgid "Production webhook secret"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:111
+msgid "HashNut → Developers → Webhooks (Production) → Signing secret."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:114
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:118
+msgid "Last webhook"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:122
+msgid "API base URL"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:125
+msgid "The HashNut address. Requests go to this URL + /v1/…"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:128
+msgid "Currencies and networks"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:130
+msgid "Buyers choose from the currencies and networks you enable in HashNut."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:132
+msgid "HashNut → Developers → Checkout for API orders"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:136
+msgid "Payment window"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:138
+msgid "How long buyers have to pay is set in HashNut. Unpaid orders are cancelled after it."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:140
+msgid "HashNut → Settings → Payments"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:145
+msgid "Exchange rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:147
+msgid "The order total is converted from your store currency to US dollars. Buyers pay that amount in a USD stablecoin, and USDT and USDC both count 1:1. To accept USDT only, untick USDC in HashNut → Developers → Checkout for API orders."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:150
+msgid "Rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:153
+msgid "Market rate (checked every minute, several sources)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:154
+msgid "Manual rate only"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:159
+msgid "Adjustment (%)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:167
+msgid "Applied to the market rate. −2 lowers the rate by 2%, so buyers pay about 2% more (1 ÷ 0.98 ≈ +2.04%); +2 means they pay about 2% less. Not applied to the fallback rate."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:170
+msgid "Manual / fallback rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:177
+msgid "Store currency per 1 USD (stablecoin). Used when no market source answers, and for every order in “Manual rate only”. A fallback rate that hasn’t been changed for 7 days is no longer used; you get an email when it is used."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:180
+msgid "Current rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:185
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:189
+msgid "Debug log"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:191
+msgid "Log API calls and webhooks"
+msgstr ""
+
+#. translators: %s: link to WooCommerce logs.
+#: includes/class-hashnut-wc-gateway.php:194
+#, php-format
+msgid "Logs go to %s (source “hashnut-crypto”). Keys and secrets are never logged."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:194
+msgid "WooCommerce → Status → Logs"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:214
+msgid "Paste this into HashNut → Developers → Webhooks (in each environment you use), then copy the signing secret here."
+msgstr ""
+
+#. translators: 1: human time difference (e.g. 3 mins), 2: event type (e.g. order.paid).
+#: includes/class-hashnut-wc-gateway.php:240
+#, php-format
+msgid "%1$s ago · %2$s"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:245
+msgid "Never"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:249
+msgid "Recent unpaid orders are also checked with HashNut every 5 minutes, in case a webhook doesn’t arrive."
+msgstr ""
+
+#. translators: %s: human time difference.
+#: includes/class-hashnut-wc-gateway.php:253
+#, php-format
+msgid "Last check: %s ago."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:316
+msgid "Market rate."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:317
+msgid "The sources didn’t give a usable answer, so the last good rate (less than an hour old) is used."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:318
+msgid "No market rate: your fallback rate is used. Check it is still close to the market."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:319
+msgid "“Manual rate only” is selected."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:322
+msgid "The sources are within 3% of each other, so their average is used."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:323
+msgid "The sources differ by 3–10%, so the lowest rate is used (buyers pay a little more; your store never gets less)."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:324
+msgid "Only one source answered."
+msgstr ""
+
+#. translators: %s: store currency code.
+#: includes/class-hashnut-wc-gateway.php:335
+#, php-format
+msgid "Store currency: %s"
+msgstr ""
+
+#. translators: %s: where the rate came from.
+#: includes/class-hashnut-wc-gateway.php:344
+#, php-format
+msgid "Source: %s"
+msgstr ""
+
+#. translators: %s: market rate before adjustment.
+#: includes/class-hashnut-wc-gateway.php:348
+#, php-format
+msgid "market %s before adjustment"
+msgstr ""
+
+#. translators: %s: human time difference, e.g. 2 mins.
+#: includes/class-hashnut-wc-gateway.php:353
+#, php-format
+msgid "updated %s ago"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:359
+msgid "HashNut is hidden at checkout."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:362
+msgid "HashNut is hidden at checkout until the rate is back."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:364
+msgid "No rate available, so HashNut is hidden at checkout."
+msgstr ""
+
+#. translators: 1: rate, e.g. 1,492, 2: sources, e.g. "Quidax, Luno".
+#: includes/class-hashnut-wc-gateway.php:376
+#, php-format
+msgid "Nigerian market rate %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: rate, e.g. 1,366, 2: signed percentage, e.g. +9.2.
+#: includes/class-hashnut-wc-gateway.php:379
+#, php-format
+msgid "International reference %1$s (%2$s%%)"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:387
+msgid "HashNut now uses the Nigerian market rate. You may not need this adjustment any more."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:413
+#: includes/class-hashnut-wc-rates.php:1155
+msgid "no answer"
+msgstr ""
+
+#. translators: %s: percentage.
+#: includes/class-hashnut-wc-gateway.php:421
+#, php-format
+msgid "Difference between sources: %s%%"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:437
+msgid "Manual rate is more than 7 days old. Check it is still right."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:437
+msgid "Fallback rate is more than 7 days old, so it won’t be used. Update it to keep a backup."
+msgstr ""
+
+#. translators: 1: rate label, 2: human time difference.
+#: includes/class-hashnut-wc-gateway.php:440
+#, php-format
+msgid "Fallback rate %1$s, last changed %2$s ago."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:446
+msgid "Refresh rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:482
+msgid "Enter the HashNut API base URL (starting with https://)."
+msgstr ""
+
+#. translators: 1: field name, 2: expected prefix.
+#: includes/class-hashnut-wc-gateway.php:531
+#, php-format
+msgid "%1$s should start with %2$s."
+msgstr ""
+
+#. translators: %s: rate, e.g. "1 USD = 1,620 NGN".
+#: includes/class-hashnut-wc-gateway.php:592
+#: assets/js/hashnut-wc-blocks.js:44
+#, js-format,php-format
+msgid "at %s"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:615
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:620
+msgid "Crypto payments aren’t set up yet. Please choose another payment method."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:626
+msgid "Crypto payments are unavailable right now. Please choose another payment method."
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:654
+msgid "You may have already paid for this order. Check the payment page before paying again."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-hashnut-wc-gateway.php:673
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#. translators: %s: error from HashNut.
+#: includes/class-hashnut-wc-gateway.php:694
+#, php-format
+msgid "HashNut couldn’t start the payment: %s"
+msgstr ""
+
+#: includes/class-hashnut-wc-gateway.php:695
+msgid "We couldn’t start the crypto payment. Please try again, or choose another payment method."
+msgstr ""
+
+#. translators: 1: HashNut order id, 2: amount in USD, 3: rate, 4: rate source, 5: environment.
+#: includes/class-hashnut-wc-gateway.php:715
+#, php-format
+msgid "HashNut payment started (%5$s): order %1$s for %2$s at %3$s (%4$s)."
+msgstr ""
+
+#. translators: 1: rate, e.g. 1,373.31, 2: currency, 3: machine source, e.g. hashnut:avg(coingecko,coinbase), 4: time (UTC).
+#: includes/class-hashnut-wc-gateway.php:724
+#, php-format
+msgid "Rate: 1 USD = %1$s %2$s · source %3$s · %4$s UTC."
+msgstr ""
+
+#. translators: 1: amount due with currency, 2: extra digits.
+#: includes/class-hashnut-wc-order-sync.php:271
+#, php-format
+msgid "HashNut asked the buyer to send exactly %1$s (the extra %2$s identifies this payment)."
+msgstr ""
+
+#. translators: 1: amount and currency (e.g. "12.50 USDC"), 2: network, 3: HashNut order id, 4: transaction hashes.
+#: includes/class-hashnut-wc-order-sync.php:302
+#, php-format
+msgid "HashNut payment received: %1$s on %2$s (HashNut order %3$s). Transaction: %4$s"
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:325
+msgid "Payment received after this order was cancelled. Check stock, then process the order manually or refund the payment in HashNut."
+msgstr ""
+
+#. translators: 1: amount and currency, 2: network.
+#: includes/class-hashnut-wc-order-sync.php:362
+#, php-format
+msgid "HashNut has seen the payment (%1$s on %2$s) and is waiting for network confirmations."
+msgstr ""
+
+#. translators: 1: received, 2: expected, 3: remaining.
+#: includes/class-hashnut-wc-order-sync.php:373
+#, php-format
+msgid "HashNut: the buyer paid %1$s of %2$s. %3$s still to pay before the payment window closes."
+msgstr ""
+
+#. translators: %s: amount and currency (e.g. "12.50 USDT").
+#: includes/class-hashnut-wc-order-sync.php:408
+#, php-format
+msgid "HashNut received %s. Waiting for you to confirm it in HashNut."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:411
+msgid "HashNut received a payment. Waiting for you to confirm it in HashNut."
+msgstr ""
+
+#. translators: 1: received, 2: expected.
+#: includes/class-hashnut-wc-order-sync.php:438
+#, php-format
+msgid "HashNut payment window closed with only %1$s of %2$s received. The money is under HashNut → Unclaimed: accept it as paid or refund it there."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:443
+msgid "HashNut payment expired without a payment."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:445
+msgid "HashNut payment was canceled."
+msgstr ""
+
+#. translators: 1: store total at checkout, 2: USD amount, 3: rate, 4: store currency.
+#: includes/class-hashnut-wc-order-sync.php:563
+#, php-format
+msgid "%1$s (%2$s at 1 USD = %3$s %4$s)"
+msgstr ""
+
+#. translators: 1: HashNut order id, 2: what it was created for, 3: order total now, 4: amount paid.
+#: includes/class-hashnut-wc-order-sync.php:567
+#, php-format
+msgid "Not marked as paid: this order changed after the HashNut payment started. HashNut order %1$s was for %2$s; the order now totals %3$s. The buyer paid %4$s. Check the order, then process it manually or refund the payment in HashNut."
+msgstr ""
+
+#. translators: 1: amount, 2: transaction hash.
+#: includes/class-hashnut-wc-order-sync.php:597
+#, php-format
+msgid "HashNut recorded a refund of %1$s (transaction %2$s). Waiting for on-chain confirmation."
+msgstr ""
+
+#. translators: 1: amount, 2: transaction hash.
+#: includes/class-hashnut-wc-order-sync.php:600
+#, php-format
+msgid "A HashNut refund of %1$s (transaction %2$s) couldn’t be verified on-chain and no longer counts. Check HashNut."
+msgstr ""
+
+#. translators: 1: amount, 2: transaction hash.
+#: includes/class-hashnut-wc-order-sync.php:603
+#, php-format
+msgid "Refunded %1$s in HashNut (transaction %2$s)."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:610
+msgid "Fully refunded in HashNut."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:628
+msgid "Late payment: the buyer paid after the payment window closed, and HashNut matched it to this order."
+msgstr ""
+
+#. translators: 1: received, 2: expected.
+#: includes/class-hashnut-wc-order-sync.php:631
+#, php-format
+msgid "Overpaid: received %1$s for %2$s. Check HashNut → Unclaimed to refund the difference."
+msgstr ""
+
+#. translators: 1: received, 2: expected.
+#: includes/class-hashnut-wc-order-sync.php:634
+#, php-format
+msgid "Underpayment accepted in HashNut: received %1$s of %2$s."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:636
+msgid "This payment was matched to the order manually in HashNut."
+msgstr ""
+
+#. translators: 1: amount and currency, 2: number of possible orders, 3: transaction hash or —, 4: reason code.
+#: includes/class-hashnut-wc-order-sync.php:674
+#, php-format
+msgid "HashNut: a payment of %1$s may belong to this order (one of %2$d possible orders, transaction %3$s, reason %4$s). Nothing has changed yet. Confirm it in HashNut → Unclaimed. The order is updated after you confirm."
+msgstr ""
+
+#. translators: 1: kind (e.g. overpaid), 2: amount, 3: status, 4: transaction or —.
+#: includes/class-hashnut-wc-order-sync.php:698
+#, php-format
+msgid "HashNut: a payment for this order needs review (%1$s, %2$s, status %3$s, transaction %4$s). Check HashNut → Unclaimed."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:780
+msgid "This payment window has closed. If you already sent money, contact the store with your transaction hash."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:783
+msgid "We received your payment. The store needs to check this order before processing it and will contact you if anything else is needed."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:785
+msgid "We’ve seen your payment and are waiting for network confirmations. This page updates when you reload it, and we’ll email you when it’s confirmed."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:788
+msgid "We received your payment. The store is confirming it, so please don’t pay again."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:790
+msgid "We received part of your payment. Please pay the rest on the payment page before it expires."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:792
+#: includes/class-hashnut-wc-order-sync.php:797
+msgid "Return to the payment page"
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:795
+msgid "We haven’t received your payment yet. If you’ve paid, it will be confirmed automatically in a few minutes."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-hashnut-wc-order-sync.php:829
+#, php-format
+msgid "Couldn’t cancel the HashNut payment: %s. Check HashNut before refunding or shipping."
+msgstr ""
+
+#: includes/class-hashnut-wc-order-sync.php:832
+msgid "HashNut payment canceled because the order was cancelled."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:141
+#: assets/js/hashnut-wc-blocks.js:19
+msgid "Pay with crypto (stablecoins)"
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:150
+msgid "You’ll pay on the secure HashNut page and choose the currency and network there."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:373
+msgid "It is hidden at checkout."
+msgstr ""
+
+#. translators: %s: store currency code.
+#: includes/class-hashnut-wc-plugin.php:376
+#, php-format
+msgid "Your store currency is %s. HashNut has no exchange rate for it, so it is hidden at checkout (supported currencies: business.hashnut.com/docs/woocommerce)."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:380
+msgid "Add your Production secret key (sk_live_…)."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:381
+msgid "Add your Sandbox secret key (sk_test_…)."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:384
+msgid "Add the webhook signing secret so orders update automatically."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:386
+msgid "No webhooks from HashNut in the last 24 hours, although you had orders. Check the webhook URL and signing secret in HashNut → Developers → Webhooks. Until then, orders are checked every 5 minutes."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:392
+#: includes/class-hashnut-wc-plugin.php:419
+#: includes/class-hashnut-wc-plugin.php:432
+#: includes/class-hashnut-wc-plugin.php:471
+msgid "HashNut Crypto:"
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:394
+#: includes/class-hashnut-wc-plugin.php:409
+msgid "Open HashNut Crypto settings"
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:411
+msgid "HashNut Crypto is hidden at checkout:"
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:412
+msgid "there is no usable exchange rate."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:412
+msgid "Set a current fallback rate to take crypto payments again."
+msgstr ""
+
+#. translators: 1: rate label, 2: human time difference.
+#: includes/class-hashnut-wc-plugin.php:423
+#, php-format
+msgid "The market rate sources didn’t answer, so orders were priced with your fallback rate (%1$s, last changed %2$s ago). Check it is still close to the market."
+msgstr ""
+
+#. translators: %s: names of the other payment methods.
+#: includes/class-hashnut-wc-plugin.php:475
+#, php-format
+msgid "Another HashNut payment method is also enabled (%s), so buyers will see two HashNut options at checkout. Once HashNut Crypto is set up, disable the old one."
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:479
+msgid "Payment methods"
+msgstr ""
+
+#: includes/class-hashnut-wc-plugin.php:491
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: market rate, 2: reference rate.
+#: includes/class-hashnut-wc-rates.php:431
+#, php-format
+msgid "The Nigerian market rate (%1$s) is below the international reference (%2$s), so it was not used."
+msgstr ""
+
+#. translators: 1: market rate, 2: percentage, 3: reference rate.
+#: includes/class-hashnut-wc-rates.php:439
+#, php-format
+msgid "The Nigerian market rate (%1$s) is %2$s%% above the international reference (%3$s). That is more than 25%%, so it was not used."
+msgstr ""
+
+#. translators: %s: source names joined with " + ".
+#: includes/class-hashnut-wc-rates.php:657
+#, php-format
+msgid "%s (average)"
+msgstr ""
+
+#. translators: %s: source names.
+#: includes/class-hashnut-wc-rates.php:660
+#, php-format
+msgid "lowest of %s"
+msgstr ""
+
+#. translators: %s: sources HashNut used, e.g. "CoinGecko + Coinbase".
+#: includes/class-hashnut-wc-rates.php:777
+#, php-format
+msgid "HashNut (%s)"
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1005
+msgid "USD store: 1:1"
+msgstr ""
+
+#. translators: %s: currency code.
+#: includes/class-hashnut-wc-rates.php:1021
+#, php-format
+msgid "HashNut can’t price orders in %s."
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1036
+msgid "Manual rate"
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1042
+msgid "Manual rate is selected but no rate is set."
+msgstr ""
+
+#. translators: %s: rate source name, e.g. CoinGecko.
+#: includes/class-hashnut-wc-rates.php:1077
+#, php-format
+msgid "%s (last known rate)"
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1097
+msgid "Fallback rate (market sources unavailable)"
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1106
+msgid "No exchange rate available."
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1108
+msgid "Fallback rate is more than 7 days old, so it isn’t used."
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-hashnut-wc-rates.php:1150
+#, php-format
+msgid "[%s] HashNut is using your fallback exchange rate"
+msgstr ""
+
+#. translators: 1: rate, e.g. "1 USD = 1,373 NGN", 2: days since it was changed.
+#: includes/class-hashnut-wc-rates.php:1153
+#, php-format
+msgid "The market rate sources didn’t answer, so new crypto orders are priced with your fallback rate: %1$s (last changed %2$s days ago)."
+msgstr ""
+
+#. translators: %s: error from the rate sources.
+#: includes/class-hashnut-wc-rates.php:1155
+#, php-format
+msgid "Why: %s"
+msgstr ""
+
+#: includes/class-hashnut-wc-rates.php:1156
+msgid "Check that the fallback rate is still close to the market. After 7 days without a change it is no longer used, and HashNut is hidden at checkout until a market rate is available."
+msgstr ""
